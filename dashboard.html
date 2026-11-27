@@ -1,93 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>BlogSpace | Login</title>
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - BlogSpace</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
+  <header class="navbar">
+    <h1>BlogSpace</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="create-blog.html">Create Blog</a>
+      <button id="logoutBtn" class="btn">Logout</button>
+    </nav>
+  </header>
 
-    <!-- Navigation Bar -->
-    <header class="navbar">
+  <main class="dashboard-container">
+    <h2 id="welcomeUser">Welcome!</h2>
+    <p>Your published blogs will appear here.</p>
+    <a href="create-blog.html" class="btn">+ Write a New Blog</a>
+    <div id="userBlogsList"></div>
+  </main>
 
-        <a href="index.html" class="logo">
-            BlogSpace.
-        </a>
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="register.html">Register</a>
-        </nav>
-
-    </header>
-
-
-    <!-- Login Form -->
-    <main class="form-container">
-
-        <form id="loginForm" class="form-card">
-
-            <h2>Welcome Back!</h2>
-
-            <p>Login to continue your blogging journey.</p>
-
-
-            <!-- Email -->
-            <label for="loginEmail">
-                Email Address
-            </label>
-
-            <input
-                type="email"
-                id="loginEmail"
-                placeholder="Enter your email"
-                required
-            >
-
-
-            <!-- Password -->
-            <label for="loginPassword">
-                Password
-            </label>
-
-            <input
-                type="password"
-                id="loginPassword"
-                placeholder="Enter your password"
-                required
-            >
-
-
-            <!-- Login Button -->
-            <button type="submit" class="btn full-btn">
-                Login
-            </button>
-
-
-            <!-- Message -->
-            <p id="loginMessage" class="message"></p>
-
-
-            <!-- Register Link -->
-            <p class="form-link">
-                Don't have an account?
-
-                <a href="register.html">
-                    Register here
-                </a>
-            </p>
-
-        </form>
-
-    </main>
-
-
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
-
+  <script src="js/script.js"></script>
 </body>
 </html>
